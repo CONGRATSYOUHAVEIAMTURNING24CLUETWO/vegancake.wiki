@@ -20,6 +20,6 @@ https://www.dropbox.com/s/gmbqsauyghyouaq/INSERTCRACKEDCODEHERE.jpeg?dl=0
 **ADDITIONAL INFORMATION**
 
 
-**HINT:** First, after you apply one manipulation, you might want the fact that 000 -> ' '
+**HINT:** After you apply one manipulation, you might want the fact that 000 -> ' '
 
 Second: I tried to include significant others in the invite, but didn't have all their emails. Please bring them!
