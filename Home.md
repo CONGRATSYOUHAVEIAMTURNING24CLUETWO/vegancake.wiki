@@ -14,7 +14,7 @@ Part 2:
 
 Part 3:
 code=1bnig58a3ah89k7lfihd28bcb
-https://www.dropbox.com/s/gmbqsauyghyouaq/+code+.jpeg?dl=0
+https://www.dropbox.com/s/gmbqsauyghyouaq/INSERTCRACKEDCODEHERE.jpeg?dl=0
 
 
 **HINT:** 000 -> ' '
