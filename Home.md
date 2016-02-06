@@ -17,6 +17,7 @@ code=1bnig58a3ah89k7lfihd28bcb
 https://www.dropbox.com/s/gmbqsauyghyouaq/INSERTCRACKEDCODEHERE.jpeg?dl=0
 
 
-**HINT:** 000 -> ' '
+**ADDITIONAL INFORMATION**
+First, a **HINT:** 000 -> ' '
 
-I tried to include significant others, but didn't have all their emails. Please bring them!
+Second: I tried to include significant others in the invite, but didn't have all their emails. Please bring them!
