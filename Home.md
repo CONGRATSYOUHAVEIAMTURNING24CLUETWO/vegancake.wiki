@@ -11,3 +11,5 @@ HELLO. WELCOME.
 4ldj64jc8c0kn08ci5i1c1b2g75lme74fbf6klfn35
 
 **HINT:** 000 -> ' '
+
+I tried to include significant others, but didn't have all their emails. Please bring them!
